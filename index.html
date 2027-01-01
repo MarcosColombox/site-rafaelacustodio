@@ -280,7 +280,6 @@ body.on-dark .hdr .logo .l-dark{display:none}body.on-dark .hdr .logo .l-light{di
 .indice li:nth-child(6){grid-column:8/13;margin-top:-6vh}
 .indice li:nth-child(7){grid-column:1/8;margin-top:4vh}
 .indice li:nth-child(8){grid-column:8/13;margin-top:12vh}
-.indice li:nth-child(9){grid-column:5/9;margin-top:6vh}
 .indice li button{display:block;width:100%;text-align:left;cursor:pointer}
 .indice .ph{position:relative;overflow:hidden;background:#d9cdb9}
 .indice li.land .ph{aspect-ratio:3/2}.indice li.port .ph{aspect-ratio:5/6}
@@ -475,7 +474,7 @@ footer .r p{margin-top:8px}
 <section class="indice" data-theme="light">
   <div class="top">
     <div><span class="caps">Portfólio</span><h2>Projetos <em>selecionados</em></h2></div>
-    <p class="ct">Nove projetos, nove maneiras de viver.<br>Toque para abrir a galeria.</p>
+    <p class="ct">Oito projetos, oito maneiras de viver.<br>Toque para abrir a galeria.</p>
   </div>
   <ul id="lista"></ul>
 </section>
@@ -549,13 +548,12 @@ gsap.registerPlugin(ScrollTrigger);
 const P=[
  {id:'santos',t:'Apartamento Santos',l:'Santos, SP',k:'Residencial · Interiores',cover:'santos-living-noite',imgs:['santos-living-noite','santos-living-marmore','santos-poltrona-detalhe','santos-eixo-jantar','santos-jantar-pendente','santos-varanda-curva','santos-living-varanda-noite','santos-suite-noite','santos-cozinha','santos-lavabo-negro','santos-painel-3d','santos-corredor-luz']},
  {id:'sp',t:'Apartamento São Paulo',l:'São Paulo, SP',k:'Residencial · Interiores',cover:'sp-painel-vazado',imgs:['sp-painel-vazado','sp-jardim-vertical','sp-travertino-escultura','sp-sofa-aparador','sp-jantar-vista','sp-corredor-led','sp-pedra-detalhe','sp-quarto-espelhos','sp-lavabo-verde']},
- {id:'vb',t:'Varandas do Bosque',l:'Catanduva, SP',k:'Empreendimento · MJM Construtora',cover:'vb-sala',imgs:['vb-sala','vb-sofa','vb-jantar','vb-cozinha']},
+ {id:'vb',t:'Varandas do Bosque',l:'Catanduva, SP',k:'Empreendimento · MJM Construtora',cover:'vb-sala',imgs:['vb-sala','vba-sala-de-estar','vb-sofa','vba-varanda-gourmet','vb-jantar','vba-sala-de-jantar','vb-cozinha','vba-cozinha-com-bancada','vba-cozinha-planejada','vba-suite','vba-dormitorio','vba-banheiro-com-box','vba-banheiro-social']},
  {id:'studio',t:'Studio SP',l:'São Paulo, SP',k:'Residencial compacto',cover:'studio-cozinha',imgs:['studio-armario-curvo','studio-cristaleira','studio-ripado-amarelo','studio-lavabo','studio-cozinha','studio-quarto','studio-varanda']},
  {id:'vm',t:'Vila Mariana',l:'São Paulo, SP',k:'Residencial · Interiores',cover:'vm-living',imgs:['vm-living','vm-poltronas','vm-jantar','vm-cozinha','vm-suite','vm-closet']},
  {id:'bahia',t:'Casa Bahia',l:'Bahia',k:'Projeto em 3D',cover:'bahia-jantar-mar',imgs:['bahia-jantar-mar','bahia-living','bahia-cozinha','bahia-estante']},
  {id:'catanduva',t:'Apartamento Catanduva',l:'Catanduva, SP',k:'Interiores · Apartamento',cover:'cat-sala-entrada',imgs:['cat-sala-entrada','cat-muxarabi-aberto','cat-muxarabi-fechado','cat-gourmet','cat-cozinha','cat-jantar','cat-hall','cat-suite','cat-suite-penteadeira','cat-banho-suite','cat-home-office','cat-vista-cima']},
- {id:'gourmet',t:'Casa Jardim do Bosque II',l:'Catanduva, SP',k:'Residencial · Interiores',cover:'casa-gourmet-dia-jardim',imgs:['casa-gourmet-dia-jardim', 'casa-living', 'casa-jantar', 'casa-sala-tv-pedra', 'casa-sala-quadro', 'casa-cozinha-bancada', 'casa-cozinha-porta', 'casa-cozinha-frontal', 'casa-home-office', 'casa-home-office-sofa', 'casa-suite-cama', 'casa-suite-tv', 'casa-closet', 'casa-banho', 'casa-gourmet-dia-bancada', 'casa-gourmet-dia-corredor', 'casa-gourmet-dia-jacuzzi', 'casa-gourmet-noite-jardim', 'casa-gourmet-noite-bancada', 'casa-gourmet-noite-corredor', 'casa-gourmet-noite-jacuzzi']},
- {id:'vbapto',t:'Apartamento Varandas do Bosque',l:'Catanduva, SP',k:'Residencial · Interiores',cover:'vba-sala-de-estar',imgs:['vba-sala-de-estar', 'vba-varanda-gourmet', 'vba-cozinha-com-bancada', 'vba-cozinha-planejada', 'vba-sala-de-jantar', 'vba-suite', 'vba-dormitorio', 'vba-banheiro-com-box', 'vba-banheiro-social']}
+ {id:'gourmet',t:'Casa Jardim do Bosque II',l:'Catanduva, SP',k:'Residencial · Interiores',cover:'casa-gourmet-dia-jardim',imgs:['casa-gourmet-dia-jardim', 'casa-living', 'casa-jantar', 'casa-sala-tv-pedra', 'casa-sala-quadro', 'casa-cozinha-bancada', 'casa-cozinha-porta', 'casa-cozinha-frontal', 'casa-home-office', 'casa-home-office-sofa', 'casa-suite-cama', 'casa-suite-tv', 'casa-closet', 'casa-banho', 'casa-gourmet-dia-bancada', 'casa-gourmet-dia-corredor', 'casa-gourmet-dia-jacuzzi', 'casa-gourmet-noite-jardim', 'casa-gourmet-noite-bancada', 'casa-gourmet-noite-corredor', 'casa-gourmet-noite-jacuzzi']}
 ];
 const byId=Object.fromEntries(P.map(p=>[p.id,p]));
 const IMG=n=>'img/'+n+'.jpg';
@@ -817,7 +815,7 @@ gsap.ticker.add(()=>{
 
 /* ---------- ÍNDICE ---------- */
 const ul=$('#lista');
-const SH=['land','port','port','land','land','port','land','land','port'];
+const SH=['land','port','port','land','land','port','land','land'];
 P.forEach((p,i)=>{const li=document.createElement('li');li.className=SH[i%SH.length];const b2=p.imgs.find(x=>x!==p.cover)||p.cover;
   li.innerHTML=`<button data-id="${p.id}" aria-label="Abrir galeria: ${p.t}"><div class="ph"><img class="a" src="${IMG(p.cover)}" alt="${p.t}" loading="lazy"><img class="b" src="${IMG(b2)}" alt="" loading="lazy"><span class="see">Ver projeto</span></div><i class="mk tl"></i><i class="mk br"></i><div class="cap"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="t">${p.t}</span><span class="m">${p.l} · <b>${p.k}</b></span></div></button>`;
   ul.appendChild(li);li.querySelector('button').addEventListener('click',()=>openGal(p.id));});
